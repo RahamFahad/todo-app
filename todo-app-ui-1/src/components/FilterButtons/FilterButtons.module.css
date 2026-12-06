@@ -1,0 +1,30 @@
+.filterContainer {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .filterBtn {
+    padding: 8px 18px;
+    border: 1px solid #cccccc;
+    background-color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555555;
+    transition: all 0.2s;
+  }
+  
+  .filterBtn:hover {
+    background-color: #eaeaea;
+  }
+  
+  .active {
+    background-color: #4a90e2;
+    color: white;
+    border-color: #4a90e2;
+  }
+  
+  .active:hover {
+    background-color: #357abd;
+  }

@@ -1,0 +1,35 @@
+.statsContainer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .statBox {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e0e0e0;
+  }
+  
+  .number {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    color: #4a90e2;
+  }
+  
+  .label {
+    font-size: 13px;
+    color: #666666;
+  }
+  
+  @media (max-width: 480px) {
+    .statsContainer {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }

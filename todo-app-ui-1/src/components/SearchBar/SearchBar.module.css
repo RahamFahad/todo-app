@@ -1,0 +1,17 @@
+.searchContainer {
+    margin-bottom: 15px;
+  }
+  
+  .searchInput {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: white;
+  }
+  
+  .searchInput:focus {
+    outline: none;
+    border-color: #4a90e2;
+  }
